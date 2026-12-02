@@ -1,8 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "priceai-cloudflare-poc",
+  "name": "cyprice",
   "main": ".open-next/worker.js",
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": false,
   "compatibility_date": "2026-06-11",
   "compatibility_flags": [
