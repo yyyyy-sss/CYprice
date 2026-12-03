@@ -1,1 +1,1 @@
-export const PUBLIC_PRICE_CACHE_ONLY_MODE = ture;
+export const PUBLIC_PRICE_CACHE_ONLY_MODE = true;
