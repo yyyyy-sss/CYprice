@@ -36,4 +36,4 @@ jobs:
           node-version: 24
       - run: npm ci
       - run: npm run build:cloudflare
-      run: node scripts/sanitize-opennext-env.mjs && node_modules/.bin/wrangler deploy --keep-vars
+      - run: node scripts/sanitize-opennext-env.mjs && node_modules/.bin/wrangler deploy --keep-vars
